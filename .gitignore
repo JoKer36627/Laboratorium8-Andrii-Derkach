@@ -1,3 +1,2 @@
 config.env
 secret.env
-# Keep credentials outside version control.
